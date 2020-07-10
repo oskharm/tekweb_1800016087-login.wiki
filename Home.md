@@ -263,10 +263,17 @@ class User extends BaseController
 ### 10. Demo project
 
 berikut adalah halaman login form 
+
 ![3](https://user-images.githubusercontent.com/62317015/87126053-ba60da00-c2b5-11ea-8762-01e79bcee30d.PNG)
+
 Berikut adalah alert ketika user telah menginputkan email dan password yang tidak sesuai pada database
+
 ![4](https://user-images.githubusercontent.com/62317015/87126057-baf97080-c2b5-11ea-9c8d-03227a68f255.PNG)
+
 Berikut adalah ketika user berhasil melakukan login dengan menginputkan email dan password yang sesuai yang terdapat pada database
+
 ![4](https://user-images.githubusercontent.com/62317015/87126057-baf97080-c2b5-11ea-9c8d-03227a68f255.PNG)
+
 Berikut adalah tampilan jika user melakukan logout 
+
 ![3](https://user-images.githubusercontent.com/62317015/87126053-ba60da00-c2b5-11ea-8762-01e79bcee30d.PNG)
